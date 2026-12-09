@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy &middot; Hermes Personal Assistant</title>
+  <meta name="description" content="Privacy Policy for Hermes Personal Assistant, a privately operated AI assistant that accesses its owner's Gmail and Google Calendar.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://tmogokgwane.github.io/hermes-personal-assistant/privacy.html">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="./">Hermes Personal Assistant</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: 9 December 2026 &middot; Last updated: 9 December 2026</p>
+
+      <section aria-labelledby="overview-heading">
+        <h2 id="overview-heading">1. Overview</h2>
+        <p>Hermes Personal Assistant ("the application") is a privately operated AI assistant. It is an independent, personal deployment of the open-source Hermes Agent software and is not operated by, or affiliated with, Nous Research.</p>
+        <p>The application is used by one person: its owner, who also operates it ("the owner", "we"). It is not offered to the public, and there is no public registration. This policy explains how the application accesses, uses, stores and shares Google user data and other data, so that it is clear and checkable.</p>
+      </section>
+
+      <section aria-labelledby="who-heading">
+        <h2 id="who-heading">2. Who can use the application</h2>
+        <p>Access is restricted to the owner. The application is authorised against the owner's own Google account only. It does not request, receive or process Google user data belonging to anyone else, except where such data is already part of the owner's own mailbox or calendar (for example, the name and email address of someone who sent the owner an email or was invited to the owner's event).</p>
+      </section>
+
+      <section aria-labelledby="scopes-heading">
+        <h2 id="scopes-heading">3. Google user data the application accesses</h2>
+        <p>The application requests only the following Google OAuth scopes:</p>
+        <div class="table-wrap">
+          <table>
+            <caption class="meta" style="caption-side: bottom; text-align: left; padding-top: 0.5rem;">Requested OAuth scopes and why each is needed</caption>
+            <thead>
+              <tr>
+                <th scope="col">Scope</th>
+                <th scope="col">Data accessed</th>
+                <th scope="col">Why it is required</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>https://www.googleapis.com/auth/gmail.modify</code></td>
+                <td>Read access to the owner's Gmail messages, message metadata (sender, recipients, subject, date, labels, headers such as List-Unsubscribe) and message content; ability to change labels, move messages to Trash and send email.</td>
+                <td>To identify promotional email, organise the inbox, move promotional messages to Gmail Trash, and send unsubscribe requests by email where a sender provides an email-based unsubscribe address.</td>
+              </tr>
+              <tr>
+                <td><code>https://www.googleapis.com/auth/calendar.events</code></td>
+                <td>Events on the owner's Google calendars: titles, times, descriptions, locations and attendees.</td>
+                <td>To view, create, update and delete events on the owner's calendars when the owner asks, or as part of a workflow the owner has set up.</td>
+              </tr>
+              <tr>
+                <td><code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code></td>
+                <td>The list of calendars on the owner's account (names and identifiers). Read-only.</td>
+                <td>To find the correct calendar to read from or write to. This scope cannot change calendars.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The application does not request access to Google Drive, Contacts, Photos, or any other Google service.</p>
+      </section>
+
+      <section aria-labelledby="use-heading">
+        <h2 id="use-heading">4. How Google user data is used</h2>
+        <h3>Gmail messages and metadata</h3>
+        <ul>
+          <li>Message metadata and content are read to classify email (for example, to identify promotional or newsletter messages) and to produce summaries or answers the owner asks for.</li>
+          <li>Labels may be added or removed to organise the inbox.</li>
+          <li>Authorised workflows may <strong>send unsubscribe emails</strong> on the owner's behalf to senders that publish an email unsubscribe address.</li>
+          <li>Authorised workflows may <strong>move promotional messages to Gmail Trash</strong>. Messages in Trash stay recoverable by the owner until Gmail removes them under its own Trash policy.</li>
+          <li>The application's promotional cleanup workflow <strong>does not permanently delete</strong> Gmail messages. It does not empty Trash.</li>
+        </ul>
+        <h3>Calendar events</h3>
+        <ul>
+          <li>Event details are read to answer the owner's questions about their schedule and to send reminders.</li>
+          <li>Events are created, changed or removed only when the owner asks, or as part of a workflow the owner has configured.</li>
+        </ul>
+        <h3>What Google user data is not used for</h3>
+        <ul>
+          <li>Google user data is <strong>not sold</strong>.</li>
+          <li>Google user data is <strong>not used for advertising</strong>, including targeted, personalised or interest-based advertising.</li>
+          <li>Google user data is not used to determine credit-worthiness or for lending purposes.</li>
+          <li>The owner does not use Google user data to develop, improve or train generalised artificial intelligence or machine-learning models.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ai-heading">
+        <h2 id="ai-heading">5. Processing by AI model providers</h2>
+        <p>To carry out a task the owner requests, the application may send the relevant portion of authorised data (for example, the text of an email to be summarised or the details of an event to be scheduled) to an AI model provider that the owner has configured. Only the data needed for that task is sent.</p>
+        <p>Each AI model provider handles data under its own terms and privacy policy, including its own rules on retention and on whether data may be used for model training. This policy does not make statements on behalf of those providers. The owner chooses which providers and account settings are used, and is responsible for choosing settings that do not permit submitted Google user data to be used to train the provider's models.</p>
+      </section>
+
+      <section aria-labelledby="telegram-heading">
+        <h2 id="telegram-heading">6. Telegram notifications</h2>
+        <p>The application may send relevant notifications to the owner through a private Telegram chat, for example a summary of cleaned-up emails or a reminder about an upcoming event. These notifications may contain limited information derived from Google user data, such as an email subject line, a sender name or an event title. Telegram processes these messages under its own terms and privacy policy.</p>
+      </section>
+
+      <section aria-labelledby="storage-heading">
+        <h2 id="storage-heading">7. Storage and security</h2>
+        <ul>
+          <li>The application runs on a privately administered server controlled by the owner. It is not offered as a public internet service.</li>
+          <li>OAuth credentials (including access and refresh tokens) are stored on that server in files with restricted filesystem permissions, so that only the account running the application can read them.</li>
+          <li>The application keeps operational data (such as logs, task history and configuration) needed to run its workflows. This may include limited information derived from Google user data, such as message identifiers or processing records.</li>
+          <li>Encrypted backups of the server may contain application configuration and operational data.</li>
+          <li>No method of storage or transmission is perfectly secure. The owner takes reasonable steps to protect the server but cannot guarantee absolute security.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sharing-heading">
+        <h2 id="sharing-heading">8. Sharing and transfer</h2>
+        <p>Google user data is shared or transferred only:</p>
+        <ul>
+          <li>with the AI model providers described in section 5, to perform tasks the owner requests;</li>
+          <li>with Telegram, as limited notification content described in section 6;</li>
+          <li>where required to comply with applicable law; or</li>
+          <li>as part of the encrypted server backups described in section 7.</li>
+        </ul>
+        <p>Google user data is not shared with data brokers, advertising platforms or information resellers.</p>
+      </section>
+
+      <section aria-labelledby="limited-use-heading">
+        <h2 id="limited-use-heading">9. Google API Services User Data Policy and Limited Use</h2>
+        <p>The application's use and transfer of information received from Google APIs is intended to follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. In line with those requirements, the owner's practices are to:</p>
+        <ol>
+          <li>use Google user data only to provide or improve the user-facing features described on this website and in this policy;</li>
+          <li>transfer Google user data to others only as needed to provide those features, to comply with applicable law, or for security purposes;</li>
+          <li>not use or transfer Google user data for serving advertisements;</li>
+          <li>not allow humans to read Google user data, other than the owner reading their own data, unless needed for security purposes, to comply with applicable law, or with the owner's explicit agreement; and</li>
+          <li>not use Google user data to develop, improve or train generalised AI or machine-learning models.</li>
+        </ol>
+        <p>This section describes the owner's intended practices. The application has <strong>not</strong> completed Google's OAuth app verification or any independent security assessment, and this policy does not claim that any such verification or assessment has taken place.</p>
+      </section>
+
+      <section aria-labelledby="retention-heading">
+        <h2 id="retention-heading">10. Retention and deletion</h2>
+        <p>Operational data and credentials are kept only as long as the application is in use. To remove retained data and credentials, the owner can:</p>
+        <ol>
+          <li>revoke the application's access to the Google account (see section 11);</li>
+          <li>delete the stored OAuth token files and client configuration from the server;</li>
+          <li>delete the application's logs, task history and other operational data from the server; and</li>
+          <li>delete or let expire any server backups that contain application data.</li>
+        </ol>
+        <p>Revoking access stops the application from reading or changing Gmail and Calendar data. It does not undo actions already taken, such as messages already moved to Trash; those remain recoverable in Gmail until Gmail removes them.</p>
+      </section>
+
+      <section aria-labelledby="revoke-heading">
+        <h2 id="revoke-heading">11. Revoking access</h2>
+        <p>The owner can revoke the application's access at any time from Google Account security settings at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (Third-party apps &amp; services), by selecting Hermes Personal Assistant and removing its access.</p>
+      </section>
+
+      <section aria-labelledby="children-heading">
+        <h2 id="children-heading">12. Children</h2>
+        <p>The application is not directed at children and is not available to anyone other than its adult owner.</p>
+      </section>
+
+      <section aria-labelledby="changes-heading">
+        <h2 id="changes-heading">13. Changes to this policy</h2>
+        <p>If the application's data practices or requested permissions change, this policy will be updated before the change takes effect, and the "Last updated" date above will change.</p>
+      </section>
+
+      <section aria-labelledby="contact-heading">
+        <h2 id="contact-heading">14. Contact</h2>
+        <p>Privacy questions or requests: <a href="mailto:tmogokgwane@gmail.com">tmogokgwane@gmail.com</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Hermes Personal Assistant &middot; An independently operated personal deployment of Hermes Agent. Not affiliated with Nous Research.</p>
+      <p><a href="./">Home</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
+    </div>
+  </footer>
+</body>
+</html>
