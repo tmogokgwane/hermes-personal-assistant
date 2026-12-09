@@ -19,11 +19,24 @@ This site exists so the Google OAuth app ("Hermes Personal Assistant" Google Clo
 | `index.html` | Application homepage |
 | `privacy.html` | Privacy policy (linked from the homepage, as Google requires) |
 | `terms.html` | Terms of use |
-| `assets/css/style.css` | Shared dark-theme stylesheet |
+| `assets/css/style.css` | Page styles; starts with the Hallmark stamp and imports the two files below |
+| `assets/css/tokens.css` | Hallmark Console theme tokens (colour, type, spacing, motion) and the `@font-face` rules |
+| `assets/css/base.css` | Hallmark base rules (focus rings, overflow, type defaults, reduced motion) |
+| `assets/fonts/` | Self-hosted Host Grotesk and Atkinson Hyperlegible Mono (latin subset), with their SIL Open Font Licence files |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is, without Jekyll |
 | `README.md` | This file |
 
-Plain HTML5 and CSS3. No JavaScript, frameworks, analytics, cookies, external fonts or external scripts.
+Plain HTML5 and CSS3. No JavaScript, frameworks, analytics, cookies, external scripts or third-party font requests.
+
+## Design system
+
+The site uses [Hallmark](https://github.com/Nutlope/hallmark) (MIT licence), Console theme, graphite colourway:
+
+- Every colour and font comes from a token in `tokens.css`. Do not put a colour or `font-family` value anywhere else.
+- Amber marks a person (the owner, the primary button). Cool blue marks something a system wrote (scope strings, dates).
+- Fonts are served from this repository, so visitors' browsers never contact a font CDN.
+
+The legal text in `privacy.html` and `terms.html` is unchanged by the redesign; only the layout around it changed.
 
 ## Deployment
 
