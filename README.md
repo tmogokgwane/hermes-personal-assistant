@@ -34,7 +34,7 @@ Plain HTML5 and CSS3. No JavaScript, frameworks, analytics, cookies, external sc
 The site uses [Hallmark](https://github.com/Nutlope/hallmark) (MIT licence), Dusk theme (`dusk: shore/periwinkle-apricot/glass`):
 
 - Every colour and font comes from a token in `tokens.css`. Do not put a colour or `font-family` value anywhere else.
-- Periwinkle marks what is on, chosen or focused (the primary button, the open row). The homepage hero is a real photograph with a light haze behind the headline; the scope record sits in smoked glass.
+- Periwinkle marks what is on, chosen or focused (the primary button, the open row). The homepage photographs are shown in full colour with no haze: light text sits on the dark lower part of each photo over a soft bottom fade.
 - Fonts are served from this repository, so visitors' browsers never contact a font CDN.
 
 The legal text in `privacy.html` and `terms.html` is unchanged by the redesign; only the layout around it changed.
@@ -46,7 +46,7 @@ The legal text in `privacy.html` and `terms.html` is unchanged by the redesign; 
 | `assets/img/gaborone-dam-dusk-*.webp` | [“Landscape in Gaborone dam”](https://commons.wikimedia.org/wiki/File:Landscape_in_Gaborone_dam.jpg) by Oratile Leipego, Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `assets/img/gaborone-dam-rocks-*.webp` | [“Landscape wood, rocks water and clouds”](https://commons.wikimedia.org/wiki/File:Landscape_wood,rocks_water_and_clouds.jpg) by Oratile Leipego, Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-Both were resized and converted to WebP; the resized files are shared under the same licence. The credit line in the homepage footer is required by the licence: keep it while the photos are used.
+Both were resized and converted to WebP; the resized files are shared under the same licence. The caption under each photo on the homepage is the credit the licence requires: keep it while the photos are used.
 
 ## Interactive elements (HTML and CSS only, no JavaScript)
 
