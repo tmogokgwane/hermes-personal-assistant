@@ -13,6 +13,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="progress" aria-hidden="true"></div>
 
   <header class="site-nav">
     <div class="container">
@@ -46,7 +47,7 @@
 
     <div class="doc-body">
       <div class="container">
-        <nav class="toc" aria-label="Privacy Policy sections">
+        <nav class="toc toc--desktop" aria-label="Privacy Policy sections">
           <ol>
             <li><a href="#overview-heading">1. Overview</a></li>
             <li><a href="#who-heading">2. Who can use the application</a></li>
@@ -65,20 +66,45 @@
           </ol>
         </nav>
 
+        <details class="toc toc--mobile">
+          <summary>Sections <span class="measured">14</span></summary>
+          <nav aria-label="Privacy Policy sections, compact">
+            <ol>
+              <li><a href="#overview-heading">1. Overview</a></li>
+              <li><a href="#who-heading">2. Who can use the application</a></li>
+              <li><a href="#scopes-heading">3. Google user data the application accesses</a></li>
+              <li><a href="#use-heading">4. How Google user data is used</a></li>
+              <li><a href="#ai-heading">5. Processing by AI model providers</a></li>
+              <li><a href="#telegram-heading">6. Telegram notifications</a></li>
+              <li><a href="#storage-heading">7. Storage and security</a></li>
+              <li><a href="#sharing-heading">8. Sharing and transfer</a></li>
+              <li><a href="#limited-use-heading">9. Google API Services User Data Policy and Limited Use</a></li>
+              <li><a href="#retention-heading">10. Retention and deletion</a></li>
+              <li><a href="#revoke-heading">11. Revoking access</a></li>
+              <li><a href="#children-heading">12. Children</a></li>
+              <li><a href="#changes-heading">13. Changes to this policy</a></li>
+              <li><a href="#contact-heading">14. Contact</a></li>
+            </ol>
+          </nav>
+        </details>
+
         <article class="prose">
           <section aria-labelledby="overview-heading">
             <h2 id="overview-heading">1. Overview</h2>
+              <a class="permalink" href="#overview-heading" aria-label="Link to section: 1. Overview"></a>
             <p>Hermes Personal Assistant ("the application") is a privately operated AI assistant. It is an independent, personal deployment of the open-source Hermes Agent software and is not operated by, or affiliated with, Nous Research.</p>
             <p>The application is used by one person: its owner, who also operates it ("the owner", "we"). It is not offered to the public, and there is no public registration. This policy explains how the application accesses, uses, stores and shares Google user data and other data, so that it is clear and checkable.</p>
           </section>
 
           <section aria-labelledby="who-heading">
             <h2 id="who-heading">2. Who can use the application</h2>
+              <a class="permalink" href="#who-heading" aria-label="Link to section: 2. Who can use the application"></a>
             <p>Access is restricted to the owner. The application is authorised against the owner's own Google account only. It does not request, receive or process Google user data belonging to anyone else, except where such data is already part of the owner's own mailbox or calendar (for example, the name and email address of someone who sent the owner an email or was invited to the owner's event).</p>
           </section>
 
           <section aria-labelledby="scopes-heading">
             <h2 id="scopes-heading">3. Google user data the application accesses</h2>
+              <a class="permalink" href="#scopes-heading" aria-label="Link to section: 3. Google user data the application accesses"></a>
             <p>The application requests only the following Google OAuth scopes:</p>
             <div class="table-wrap">
               <table>
@@ -114,6 +140,7 @@
 
           <section aria-labelledby="use-heading">
             <h2 id="use-heading">4. How Google user data is used</h2>
+              <a class="permalink" href="#use-heading" aria-label="Link to section: 4. How Google user data is used"></a>
             <h3>Gmail messages and metadata</h3>
             <ul>
               <li>Message metadata and content are read to classify email (for example, to identify promotional or newsletter messages) and to produce summaries or answers the owner asks for.</li>
@@ -138,17 +165,20 @@
 
           <section aria-labelledby="ai-heading">
             <h2 id="ai-heading">5. Processing by AI model providers</h2>
+              <a class="permalink" href="#ai-heading" aria-label="Link to section: 5. Processing by AI model providers"></a>
             <p>To carry out a task the owner requests, the application may send the relevant portion of authorised data (for example, the text of an email to be summarised or the details of an event to be scheduled) to an AI model provider that the owner has configured. Only the data needed for that task is sent.</p>
             <p>Each AI model provider handles data under its own terms and privacy policy, including its own rules on retention and on whether data may be used for model training. This policy does not make statements on behalf of those providers. The owner chooses which providers and account settings are used, and is responsible for choosing settings that do not permit submitted Google user data to be used to train the provider's models.</p>
           </section>
 
           <section aria-labelledby="telegram-heading">
             <h2 id="telegram-heading">6. Telegram notifications</h2>
+              <a class="permalink" href="#telegram-heading" aria-label="Link to section: 6. Telegram notifications"></a>
             <p>The application may send relevant notifications to the owner through a private Telegram chat, for example a summary of cleaned-up emails or a reminder about an upcoming event. These notifications may contain limited information derived from Google user data, such as an email subject line, a sender name or an event title. Telegram processes these messages under its own terms and privacy policy.</p>
           </section>
 
           <section aria-labelledby="storage-heading">
             <h2 id="storage-heading">7. Storage and security</h2>
+              <a class="permalink" href="#storage-heading" aria-label="Link to section: 7. Storage and security"></a>
             <ul>
               <li>The application runs on a privately administered server controlled by the owner. It is not offered as a public internet service.</li>
               <li>OAuth credentials (including access and refresh tokens) are stored on that server in files with restricted filesystem permissions, so that only the account running the application can read them.</li>
@@ -160,6 +190,7 @@
 
           <section aria-labelledby="sharing-heading">
             <h2 id="sharing-heading">8. Sharing and transfer</h2>
+              <a class="permalink" href="#sharing-heading" aria-label="Link to section: 8. Sharing and transfer"></a>
             <p>Google user data is shared or transferred only:</p>
             <ul>
               <li>with the AI model providers described in section 5, to perform tasks the owner requests;</li>
@@ -172,6 +203,7 @@
 
           <section aria-labelledby="limited-use-heading">
             <h2 id="limited-use-heading">9. Google API Services User Data Policy and Limited Use</h2>
+              <a class="permalink" href="#limited-use-heading" aria-label="Link to section: 9. Google API Services User Data Policy and Limited Use"></a>
             <p>The application's use and transfer of information received from Google APIs is intended to follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. In line with those requirements, the owner's practices are to:</p>
             <ol>
               <li>use Google user data only to provide or improve the user-facing features described on this website and in this policy;</li>
@@ -185,6 +217,7 @@
 
           <section aria-labelledby="retention-heading">
             <h2 id="retention-heading">10. Retention and deletion</h2>
+              <a class="permalink" href="#retention-heading" aria-label="Link to section: 10. Retention and deletion"></a>
             <p>Operational data and credentials are kept only as long as the application is in use. To remove retained data and credentials, the owner can:</p>
             <ol>
               <li>revoke the application's access to the Google account (see section 11);</li>
@@ -197,23 +230,28 @@
 
           <section aria-labelledby="revoke-heading">
             <h2 id="revoke-heading">11. Revoking access</h2>
+              <a class="permalink" href="#revoke-heading" aria-label="Link to section: 11. Revoking access"></a>
             <p>The owner can revoke the application's access at any time from Google Account security settings at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (Third-party apps &amp; services), by selecting Hermes Personal Assistant and removing its access.</p>
           </section>
 
           <section aria-labelledby="children-heading">
             <h2 id="children-heading">12. Children</h2>
+              <a class="permalink" href="#children-heading" aria-label="Link to section: 12. Children"></a>
             <p>The application is not directed at children and is not available to anyone other than its adult owner.</p>
           </section>
 
           <section aria-labelledby="changes-heading">
             <h2 id="changes-heading">13. Changes to this policy</h2>
+              <a class="permalink" href="#changes-heading" aria-label="Link to section: 13. Changes to this policy"></a>
             <p>If the application's data practices or requested permissions change, this policy will be updated before the change takes effect, and the "Last updated" date above will change.</p>
           </section>
 
           <section aria-labelledby="contact-heading">
             <h2 id="contact-heading">14. Contact</h2>
+              <a class="permalink" href="#contact-heading" aria-label="Link to section: 14. Contact"></a>
             <p>Privacy questions or requests: <a href="mailto:tmogokgwane@gmail.com">tmogokgwane@gmail.com</a></p>
           </section>
+          <p class="back-top"><a class="text-link" href="#main">Back to top</a></p>
         </article>
       </div>
     </div>

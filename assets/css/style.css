@@ -275,14 +275,25 @@
 
 .record li {
   counter-increment: scope;
-  display: grid;
-  grid-template-columns: var(--space-lg) minmax(0, 1fr);
-  gap: var(--space-2xs) var(--space-md);
-  padding: var(--space-lg) var(--space-xl);
   border-bottom: var(--rule-hair) solid var(--color-rule);
 }
 
-.record li::before {
+.record summary {
+  display: grid;
+  grid-template-columns: var(--space-lg) minmax(0, 1fr) var(--space-lg);
+  gap: var(--space-2xs) var(--space-md);
+  align-items: start;
+  padding: var(--space-lg) var(--space-xl);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+
+.record summary::-webkit-details-marker {
+  display: none;
+}
+
+.record summary::before {
   content: counter(scope);
   grid-row: 1 / span 2;
   font-family: var(--font-outlier);
@@ -290,8 +301,90 @@
   color: var(--color-muted);
 }
 
-.record li .scope-use {
+.record summary > * {
+  grid-column: 2;
+}
+
+.record summary::after {
+  content: "";
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  justify-self: end;
+  width: var(--space-sm);
+  height: var(--space-sm);
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+  color: var(--color-muted);
+  transition: transform var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+}
+
+.record summary:hover {
+  background: color-mix(in oklab, var(--color-paper-2) 70%, var(--color-rule));
+}
+
+.record summary:hover::after {
+  color: var(--color-ink);
+}
+
+.record summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.record details[open] > summary::after {
+  transform: rotate(45deg);
+  color: var(--color-accent);
+}
+
+.record details[open] > summary {
+  background: color-mix(in oklab, var(--color-paper-2) 70%, var(--color-rule));
+}
+
+.record .scope-use {
   color: var(--color-ink-2);
+}
+
+.scope-detail {
+  display: grid;
+  gap: var(--space-md);
+  margin: 0;
+  padding: var(--space-xs) var(--space-xl) var(--space-lg) calc(var(--space-xl) + var(--space-lg) + var(--space-md));
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.scope-detail dt {
+  color: var(--color-muted);
+  margin-bottom: var(--space-3xs);
+}
+
+.scope-detail dd {
+  margin: 0;
+  color: var(--color-ink-2);
+  max-width: 60ch;
+}
+
+@supports (interpolate-size: allow-keywords) {
+  .record details {
+    interpolate-size: allow-keywords;
+  }
+
+  .record details::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height var(--dur-long) var(--ease-out), content-visibility var(--dur-long) allow-discrete;
+  }
+
+  .record details[open]::details-content {
+    height: auto;
+  }
+}
+
+.record-note {
+  padding: var(--space-md) var(--space-xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  font-size: var(--text-sm);
 }
 
 .record-foot {
@@ -711,7 +804,8 @@
   }
 
   .record-head,
-  .record li,
+  .record summary,
+  .record-note,
   .record-foot div {
     padding-inline: var(--space-lg);
   }
@@ -732,4 +826,204 @@
   .notice p {
     font-size: var(--text-lg);
   }
+
+  .scope-detail {
+    padding-inline: var(--space-lg);
+  }
 }
+
+/* Policy pages: interaction */
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.prose section {
+  position: relative;
+}
+
+.permalink {
+  position: absolute;
+  top: calc(var(--space-2xl) + 0.15em);
+  left: calc(var(--space-xl) * -1);
+  display: grid;
+  place-items: center;
+  width: var(--space-xl);
+  height: var(--space-xl);
+  border-radius: var(--radius-pill);
+  color: var(--color-muted);
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+}
+
+.prose section:first-child .permalink {
+  top: 0.15em;
+}
+
+.permalink::before {
+  content: "#";
+  font-family: var(--font-outlier);
+  font-size: var(--text-lg);
+}
+
+.prose section:hover .permalink,
+.permalink:focus-visible {
+  opacity: 1;
+}
+
+.permalink:hover {
+  color: var(--color-accent);
+}
+
+.prose h2:target {
+  animation: target-flash 1.6s var(--ease-out) 1;
+}
+
+@keyframes target-flash {
+  0%,
+  35% {
+    color: var(--color-accent);
+  }
+
+  100% {
+    color: var(--color-ink);
+  }
+}
+
+.toc--mobile {
+  display: none;
+}
+
+.toc--mobile summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: 48px;
+  padding-inline: var(--space-lg);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-paper-2);
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+  transition: border-color var(--dur-short) var(--ease-out);
+}
+
+.toc--mobile summary::-webkit-details-marker {
+  display: none;
+}
+
+.toc--mobile summary:hover {
+  border-color: var(--color-muted);
+}
+
+.toc--mobile summary .measured {
+  margin-left: auto;
+}
+
+.toc--mobile summary::after {
+  content: "";
+  width: var(--space-xs);
+  height: var(--space-xs);
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  color: var(--color-muted);
+  transform: translateY(-25%) rotate(45deg);
+  transition: transform var(--dur-short) var(--ease-out);
+}
+
+.toc--mobile[open] summary::after {
+  transform: translateY(25%) rotate(-135deg);
+}
+
+.toc--mobile nav {
+  margin-top: var(--space-md);
+}
+
+.back-top {
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-lg);
+  border-top: var(--rule-hair) solid var(--color-rule);
+  font-size: var(--text-sm);
+}
+
+.table-wrap tbody tr {
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+
+.table-wrap tbody tr:hover {
+  background: color-mix(in oklab, var(--color-paper-2) 70%, var(--color-rule));
+}
+
+.progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .progress {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: var(--z-sticky-nav);
+      height: 2px;
+      background: var(--color-accent);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      animation: read-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+@keyframes read-progress {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 60rem) {
+  .toc--desktop {
+    display: none;
+  }
+
+  .toc--mobile {
+    display: block;
+    grid-column: 1 / -1;
+    position: static;
+  }
+
+  .permalink {
+    display: none;
+  }
+}
+
+/* toc:target:start (generated by build_docs.py) */
+.doc-body:has(#ai-heading:target) .toc a[href="#ai-heading"],
+.doc-body:has(#changes-heading:target) .toc a[href="#changes-heading"],
+.doc-body:has(#children-heading:target) .toc a[href="#children-heading"],
+.doc-body:has(#contact-heading:target) .toc a[href="#contact-heading"],
+.doc-body:has(#disable-heading:target) .toc a[href="#disable-heading"],
+.doc-body:has(#google-heading:target) .toc a[href="#google-heading"],
+.doc-body:has(#limited-use-heading:target) .toc a[href="#limited-use-heading"],
+.doc-body:has(#limits-heading:target) .toc a[href="#limits-heading"],
+.doc-body:has(#overview-heading:target) .toc a[href="#overview-heading"],
+.doc-body:has(#registration-heading:target) .toc a[href="#registration-heading"],
+.doc-body:has(#retention-heading:target) .toc a[href="#retention-heading"],
+.doc-body:has(#review-heading:target) .toc a[href="#review-heading"],
+.doc-body:has(#revoke-heading:target) .toc a[href="#revoke-heading"],
+.doc-body:has(#scope-heading:target) .toc a[href="#scope-heading"],
+.doc-body:has(#scopes-heading:target) .toc a[href="#scopes-heading"],
+.doc-body:has(#sharing-heading:target) .toc a[href="#sharing-heading"],
+.doc-body:has(#storage-heading:target) .toc a[href="#storage-heading"],
+.doc-body:has(#telegram-heading:target) .toc a[href="#telegram-heading"],
+.doc-body:has(#use-heading:target) .toc a[href="#use-heading"],
+.doc-body:has(#who-heading:target) .toc a[href="#who-heading"] {
+  color: var(--color-accent);
+  border-left-color: var(--color-accent);
+}
+/* toc:target:end */

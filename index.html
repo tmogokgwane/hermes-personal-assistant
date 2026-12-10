@@ -46,18 +46,61 @@
           </div>
           <ol>
             <li>
-              <code class="measured">https://<wbr>www<wbr>.googleapis<wbr>.com/<wbr>auth/<wbr>gmail<wbr>.modify</code>
-              <span class="scope-use">Read, label, trash and send the owner's Gmail</span>
+              <details name="scope">
+                <summary>
+                  <code class="measured">https://<wbr>www<wbr>.googleapis<wbr>.com/<wbr>auth/<wbr>gmail<wbr>.modify</code>
+                  <span class="scope-use">Read, label, trash and send the owner's Gmail</span>
+                </summary>
+                <dl class="scope-detail">
+                  <div>
+                    <dt>Data accessed</dt>
+                    <dd>Read access to the owner's Gmail messages, message metadata (sender, recipients, subject, date, labels, headers such as List-Unsubscribe) and message content; ability to change labels, move messages to Trash and send email.</dd>
+                  </div>
+                  <div>
+                    <dt>Why it is required</dt>
+                    <dd>To identify promotional email, organise the inbox, move promotional messages to Gmail Trash, and send unsubscribe requests by email where a sender provides an email-based unsubscribe address.</dd>
+                  </div>
+                </dl>
+              </details>
             </li>
             <li>
-              <code class="measured">https://<wbr>www<wbr>.googleapis<wbr>.com/<wbr>auth/<wbr>calendar<wbr>.events</code>
-              <span class="scope-use">View, create, update and delete the owner's calendar events</span>
+              <details name="scope">
+                <summary>
+                  <code class="measured">https://<wbr>www<wbr>.googleapis<wbr>.com/<wbr>auth/<wbr>calendar<wbr>.events</code>
+                  <span class="scope-use">View, create, update and delete the owner's calendar events</span>
+                </summary>
+                <dl class="scope-detail">
+                  <div>
+                    <dt>Data accessed</dt>
+                    <dd>Events on the owner's Google calendars: titles, times, descriptions, locations and attendees.</dd>
+                  </div>
+                  <div>
+                    <dt>Why it is required</dt>
+                    <dd>To view, create, update and delete events on the owner's calendars when the owner asks, or as part of a workflow the owner has set up.</dd>
+                  </div>
+                </dl>
+              </details>
             </li>
             <li>
-              <code class="measured">https://<wbr>www<wbr>.googleapis<wbr>.com/<wbr>auth/<wbr>calendar<wbr>.calendarlist<wbr>.readonly</code>
-              <span class="scope-use">Read the list of the owner's calendars, read-only</span>
+              <details name="scope">
+                <summary>
+                  <code class="measured">https://<wbr>www<wbr>.googleapis<wbr>.com/<wbr>auth/<wbr>calendar<wbr>.calendarlist<wbr>.readonly</code>
+                  <span class="scope-use">Read the list of the owner's calendars, read-only</span>
+                </summary>
+                <dl class="scope-detail">
+                  <div>
+                    <dt>Data accessed</dt>
+                    <dd>The list of calendars on the owner's account (names and identifiers). Read-only.</dd>
+                  </div>
+                  <div>
+                    <dt>Why it is required</dt>
+                    <dd>To find the correct calendar to read from or write to. This scope cannot change calendars.</dd>
+                  </div>
+                </dl>
+              </details>
             </li>
           </ol>
+          <p class="record-note"><a class="text-link" href="privacy.html#scopes-heading">How each scope is used, in the privacy policy</a></p>
           <dl class="record-foot">
             <div>
               <dt>Who</dt>
