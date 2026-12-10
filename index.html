@@ -8,13 +8,14 @@
   <meta name="robots" content="index, follow">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://tmogokgwane.github.io/hermes-personal-assistant/">
-  <link rel="preload" href="assets/fonts/host-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/gaborone-dam-dusk-2300.webp" as="image" type="image/webp" imagesrcset="assets/img/gaborone-dam-dusk-1200.webp 1200w, assets/img/gaborone-dam-dusk-2300.webp 2300w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/wix-madefor-display-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-nav">
+  <header class="site-nav site-nav--photo">
     <div class="container">
       <a class="wordmark" href="./" aria-label="Hermes Personal Assistant, home">Hermes Personal Assistant</a>
       <nav aria-label="Main">
@@ -28,14 +29,16 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-heading">
+    <section class="hero photo-stage photo-stage--drift" aria-labelledby="hero-heading">
+      <img class="photo-stage__img" src="assets/img/gaborone-dam-dusk-2300.webp" srcset="assets/img/gaborone-dam-dusk-1200.webp 1200w, assets/img/gaborone-dam-dusk-2300.webp 2300w" sizes="100vw" width="2300" height="1534" alt="Gaborone Dam at dusk: still water and granite rocks under a pink and grey evening sky" fetchpriority="high">
+      <div class="photo-stage__scrim" aria-hidden="true"></div>
       <div class="container">
         <div class="hero-text">
           <h1 id="hero-heading">Hermes Personal Assistant</h1>
           <p class="lead">A privately operated AI assistant built exclusively for its owner's personal productivity and automation.</p>
           <div class="actions">
             <a class="btn btn--primary" href="privacy.html">Read the privacy policy</a>
-            <a class="btn" href="terms.html">Terms of use</a>
+            <a class="btn btn--day" href="terms.html">Terms of use</a>
           </div>
         </div>
 
@@ -104,7 +107,7 @@
           <dl class="record-foot">
             <div>
               <dt>Who</dt>
-              <dd class="person">The owner</dd>
+              <dd>The owner</dd>
             </div>
             <div>
               <dt>Account</dt>
@@ -119,56 +122,74 @@
       </div>
     </section>
 
-    <section class="band notice section--tight" aria-labelledby="notice-heading" role="note">
+    <section class="section split" aria-labelledby="notice-heading">
       <div class="container">
         <h2 id="notice-heading">Informational website only.</h2>
-        <p>Hermes Personal Assistant is not a public service. It is not available for public registration, sign-up or use. Only its owner can use it, and only with the owner's own Google account.</p>
+        <div class="well" role="note">
+          <div class="well-card">
+            <p>Hermes Personal Assistant is not a public service. It is not available for public registration, sign-up or use. Only its owner can use it, and only with the owner's own Google account.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="features-heading">
+    <section class="section features" aria-labelledby="features-heading">
       <div class="container">
-        <div class="section-head">
-          <h2 id="features-heading">What it does</h2>
-        </div>
-        <ul class="panels">
+        <h2 id="features-heading">What it does</h2>
+        <ul class="feature-list">
           <li>
-            <h3>Gmail organisation</h3>
-            <p>Sorts the owner's inbox and cleans up promotional email by moving it to Gmail Trash.</p>
+            <details name="feature" open>
+              <summary>Gmail organisation</summary>
+              <p>Sorts the owner's inbox and cleans up promotional email by moving it to Gmail Trash.</p>
+            </details>
           </li>
           <li>
-            <h3>Email management</h3>
-            <p>Helps manage messages and automates unsubscribing from unwanted mailing lists.</p>
+            <details name="feature">
+              <summary>Email management</summary>
+              <p>Helps manage messages and automates unsubscribing from unwanted mailing lists.</p>
+            </details>
           </li>
           <li>
-            <h3>Calendar management</h3>
-            <p>Creates, updates and reviews events in the owner's Google Calendar.</p>
+            <details name="feature">
+              <summary>Calendar management</summary>
+              <p>Creates, updates and reviews events in the owner's Google Calendar.</p>
+            </details>
           </li>
           <li>
-            <h3>Productivity and tasks</h3>
-            <p>Automates routine personal tasks and keeps track of to-dos.</p>
+            <details name="feature">
+              <summary>Productivity and tasks</summary>
+              <p>Automates routine personal tasks and keeps track of to-dos.</p>
+            </details>
           </li>
           <li>
-            <h3>Research and information</h3>
-            <p>Helps the owner research topics and organise information.</p>
+            <details name="feature">
+              <summary>Research and information</summary>
+              <p>Helps the owner research topics and organise information.</p>
+            </details>
           </li>
           <li>
-            <h3>Scheduled workflows</h3>
-            <p>Runs recurring jobs at times the owner sets.</p>
+            <details name="feature">
+              <summary>Scheduled workflows</summary>
+              <p>Runs recurring jobs at times the owner sets.</p>
+            </details>
           </li>
           <li>
-            <h3>Telegram notifications</h3>
-            <p>Sends the owner summaries and alerts through a private Telegram chat.</p>
+            <details name="feature">
+              <summary>Telegram notifications</summary>
+              <p>Sends the owner summaries and alerts through a private Telegram chat.</p>
+            </details>
           </li>
           <li>
-            <h3>Infrastructure monitoring</h3>
-            <p>Watches the health of the owner's personal servers and services.</p>
+            <details name="feature">
+              <summary>Infrastructure monitoring</summary>
+              <p>Watches the health of the owner's personal servers and services.</p>
+            </details>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="section split band" aria-labelledby="google-heading">
+    <section class="section split" aria-labelledby="google-heading">
       <div class="container">
         <h2 id="google-heading">Use of Google account data</h2>
         <div class="split-body">
@@ -187,6 +208,18 @@
         </div>
       </div>
     </section>
+
+    <section class="closing photo-stage" aria-labelledby="contact-heading">
+      <img class="photo-stage__img" src="assets/img/gaborone-dam-rocks-2400.webp" srcset="assets/img/gaborone-dam-rocks-1200.webp 1200w, assets/img/gaborone-dam-rocks-2400.webp 2400w" sizes="100vw" width="2400" height="1602" alt="A weathered tree stump between granite boulders at the edge of Gaborone Dam in the evening" loading="lazy" decoding="async">
+      <div class="photo-stage__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <h2 id="contact-heading">Contact</h2>
+        <p>Questions about this application or its privacy practices:</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="mailto:tmogokgwane@gmail.com">tmogokgwane@gmail.com</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -197,10 +230,6 @@
         <p>Not affiliated with Nous Research.</p>
       </div>
       <div class="footer-links">
-        <section class="footer-contact" aria-labelledby="contact-heading">
-          <h2 id="contact-heading">Contact</h2>
-          <p>Questions about this application or its privacy practices: <a href="mailto:tmogokgwane@gmail.com">tmogokgwane@gmail.com</a></p>
-        </section>
         <nav aria-label="Footer">
           <ul>
             <li><a href="./">Home</a></li>
@@ -209,6 +238,7 @@
           </ul>
         </nav>
       </div>
+      <p class="credits">Photographs of Gaborone Dam: <a href="https://commons.wikimedia.org/wiki/File:Landscape_in_Gaborone_dam.jpg">“Landscape in Gaborone dam”</a> and <a href="https://commons.wikimedia.org/wiki/File:Landscape_wood,rocks_water_and_clouds.jpg">“Landscape wood, rocks water and clouds”</a> by Oratile Leipego, via Wikimedia Commons, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP for this site.</p>
     </div>
   </footer>
 </body>
