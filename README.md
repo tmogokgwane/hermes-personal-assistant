@@ -77,7 +77,7 @@ Every push to `main` redeploys automatically, usually within 1–2 minutes. Chec
 
 ## Updating content
 
-1. Edit the HTML file.
+1. Edit the HTML file. After any CSS change, bump the `?v=` value on the stylesheet links in all three pages and on the two `@import` lines in `style.css`, so browsers fetch the new styles.
 2. Update the "Last updated" date on `privacy.html` or `terms.html` if their content changed.
 3. Commit and push to `main`.
 4. Open the live URL and confirm the change.

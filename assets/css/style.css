@@ -3,8 +3,8 @@
  * axes: dark/grotesk-sans/cool-periwinkle · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, by the owner's direction the photographs carry no scrim, so the head sits on the dark foot of the frame with only a bottom fade and a soft text shadow; departs from Dusk's fog scrim */
 /* Hallmark · answered F15 · policy pages keep their own Banner hero on slate; one container, one primary pill, one radius per level across all three pages */
-@import url("./tokens.css");
-@import url("./base.css");
+@import url("./tokens.css?v=20261210b");
+@import url("./base.css?v=20261210b");
 
 /* Chrome */
 
